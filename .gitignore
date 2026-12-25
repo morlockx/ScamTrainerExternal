@@ -1,0 +1,11 @@
+# Build output
+build/
+.vs/
+x64/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.user
+*.suo
